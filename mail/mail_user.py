@@ -4,13 +4,13 @@ from email.mime.image import MIMEImage
 import smtplib
 
 # SMTP Config
-smtp_server = 'partage.univ-avignon.fr'
+smtp_server = ''
 smtp_port = 465
-smtp_username ='melissa.boutlendj@alumni.univ-avignon.fr'
-smtp_password ='Melissa@2022Feriel@2024'
+smtp_username =''
+smtp_password =''
 
 # Email Conf
-to_email = 'melissaboutlendj@gmail.com'
+to_email = ''
 subject = 'situation de crise'
 body = 'Attention, un nouvel utilisateur est connecté !'
 

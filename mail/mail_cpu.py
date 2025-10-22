@@ -6,8 +6,8 @@ from email.mime.image import MIMEImage
 # Paramètres SMTP
 smtp_server = 'partage.univ-avignon.fr'
 smtp_port = 465
-smtp_username = 'melissa.boutlendj@alumni.univ-avignon.fr'
-smtp_password = 'Melissa@2022Feriel@2024'
+smtp_username = ''
+smtp_password = ''
 
 # Destinataire de l'e-mail
 to_email = 'melissaboutlendj@gmail.com'
